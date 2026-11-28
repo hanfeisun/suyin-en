@@ -1,0 +1,102 @@
+/* 溯音 · 英语篇：在汉语篇样式之上换一套颜色，并补上新版块 */
+:root{
+  --paper:#eef0ea; --paper2:#e2e6dc; --card:#f8f9f4; --ink:#1a1f24; --ink2:#434c55; --ink3:#7b858d; --line:#cdd3c8;
+  --red:#1f5673; --red2:#3a7ea0;
+  --latin:"Iowan Old Style","Palatino Linotype","Book Antiqua","Palatino",Georgia,"Noto Serif SC",serif;
+  --ipa:"Charis SIL","Doulos SIL","Gentium Plus","Segoe UI","Noto Sans","Lucida Sans Unicode","Cambria",sans-serif;
+}
+body{background-image:radial-gradient(rgba(60,90,100,.07) 1px,transparent 1px)}
+.top{background:rgba(238,240,234,.94)}
+.btn{box-shadow:0 3px 0 #143a4e}.btn:active{box-shadow:0 1px 0 #143a4e}
+.picker button.on{box-shadow:0 3px 0 #143a4e}
+table.cmp td.hl{background:rgba(31,86,115,.09)}
+
+/* stage and language colours */
+.l-pie{--lc:#6b6257}.l-schl{--lc:#8a7a5c}.l-pgm{--lc:#8a5a14}.l-oe{--lc:#3f6b57}.l-me{--lc:#35507f}.l-eme{--lc:#7b3f8c}
+.l-la{--lc:#9a3b2e}.l-grc{--lc:#2a6f97}.l-sa{--lc:#b06a1c}.l-got{--lc:#5d6d1f}.l-de{--lc:#4a4f55}.l-on{--lc:#2f6f7f}.l-fro{--lc:#a3476b}.l-nl{--lc:#c05a1c}.l-nan{--lc:#167a80}
+.g0{--lc:#23527c}.g1{--lc:#a8321f}.g2{--lc:#2f7f5f}.g3{--lc:#8a3a78}
+.dash{color:var(--ink3)}
+
+/* the word and its chain */
+.picker button{font-family:var(--latin);font-size:19px;width:auto;min-width:52px;padding:0 14px;height:46px}
+.flow-ch{font-family:var(--latin);font-size:64px;font-style:italic;letter-spacing:.5px}
+.chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px 0}
+.chain .stage{flex:1 1 150px;min-width:140px}
+.chain .arrow{flex:none;width:30px;display:flex;align-items:center;justify-content:center}
+.stage .meta.ipa{font-size:14px;color:var(--ink2)}
+.flow-cog{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line);line-height:2.3}
+.flow-cog .cog i{font-style:normal;font-size:12px;color:var(--ink3)}
+.mgroup{margin-bottom:8px}
+.mgroup h5{margin:10px 0 4px;font-size:12px;color:var(--ink3);font-weight:400;letter-spacing:1px}
+.moderns{grid-template-columns:repeat(auto-fill,minmax(215px,1fr))}
+.moderns .stage{grid-template-columns:78px 1fr}
+.moderns .stage h4 i{display:inline;margin-left:4px;font-size:10px;border:1px solid var(--line);border-radius:4px;padding:0 3px}
+.story .tags{margin-top:8px;font-family:var(--sans);font-size:13px;color:var(--ink3)}
+.samples .s .wd,table.cmp td.ch{font-family:var(--latin)}
+.samples .s .wd{font-size:18px;font-style:italic}
+table.cmp td.ch{font-size:19px}
+table.cmp td.ch a{font-style:italic}
+table.cmp td.ch b{font-family:var(--sans);font-size:13px;letter-spacing:.5px}
+table.cmp td.ch small{display:block;margin-left:0;line-height:1.2}
+.tcap{font-size:16px;margin:18px 0 0}
+.tcap .more{font-family:var(--sans);font-size:13px;font-weight:400;margin-left:8px}
+.sibling{margin-top:38px;padding:14px 18px;border:1px dashed var(--line);border-radius:12px;font-family:var(--serif);color:var(--ink2)}
+
+/* word grid */
+.wordgrid{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));max-height:236px}
+.wordgrid a{height:54px}
+.wordgrid a b{font-family:var(--latin);font-size:18px;font-style:italic}
+.wordgrid a i{font-family:var(--sans);font-size:11px}
+.search{width:210px}
+
+/* accents */
+.accpicker{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 18px}
+.accgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.accgroup h5{margin:0 4px 0 0;font-size:12px;color:var(--ink3);font-weight:400;letter-spacing:1px}
+.accgroup a{border:1.5px solid var(--lc,var(--ink3));color:var(--lc,var(--ink2));background:var(--card);border-radius:999px;padding:2px 13px;font-family:var(--serif);font-size:15px}
+.accgroup a:hover{text-decoration:none;background:var(--paper2)}
+.accgroup a.on{background:var(--lc,var(--ink));color:#fff}
+.feats{margin:10px 0 0;padding-left:1.2em;font-size:15px;line-height:1.85;max-width:52em}
+.feats li{margin:2px 0}
+.feats .ipa,.prose .ipa{background:var(--paper2);padding:0 4px;border-radius:4px}
+.cmpline.wide{grid-template-columns:1fr;border-bottom:none;padding:3px 0}
+.ipa.sm{font-size:13.5px;color:var(--ink2)}
+table.matrix td,table.matrix th{white-space:nowrap}
+table.matrix td .rd{font-size:13px;padding:1px 6px 1px 5px}
+
+/* texts */
+.poemtabs button{font-family:var(--serif);font-size:16px}
+.poem h2{font-family:var(--serif);font-size:28px;font-weight:700}
+.langbar .lb-g{font-size:12px;color:var(--ink3);margin:0 2px 0 10px}
+.langbar .lb-g:first-child{margin-left:0}
+.langbar button{font-size:14px;padding:3px 12px}
+.tlines{margin:12px 0 18px;display:grid;gap:4px}
+.tline{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;cursor:pointer;border:1px solid transparent}
+.tline:hover{background:var(--paper)}
+.tline.sel{border-color:var(--line);background:var(--paper)}
+.tline.playing{background:color-mix(in srgb,var(--lc) 13%,var(--card));border-color:var(--lc)}
+.tl-main{flex:1;min-width:0}
+.tl-text{font-family:var(--latin);font-size:20px;line-height:1.45}
+.tl-ipa{font-size:14.5px;color:var(--lc);line-height:1.5}
+.tl-zh{font-size:13px;color:var(--ink3);line-height:1.5}
+.tline .play{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--lc);cursor:pointer;font-size:10px;flex:none}
+.cmpline{grid-template-columns:74px 1fr}
+.rd{white-space:normal;text-align:left}
+table.cmp td .rd,.moderns .rd,.samples .rd,.chain .rd{white-space:nowrap}
+.gvs{max-width:560px;display:block;margin:10px 0}
+.gvs text{font-family:var(--ipa);font-size:17px;fill:var(--ink)}
+.gvs .lbl{font-family:var(--sans);font-size:12px;fill:var(--ink3)}
+.gvs path{fill:none;stroke:var(--red);stroke-width:1.8}
+@media(max-width:640px){.flow-ch{font-size:46px}.tl-text{font-size:17px}}
+
+/* sister languages */
+.l-ohg{--lc:#6f6f3a}.l-sv{--lc:#2b6f8f}.l-is{--lc:#3a5f9a}
+.l-fr{--lc:#3b4fa0}.l-es{--lc:#b5471f}.l-it{--lc:#2f7f4f}.l-pt{--lc:#1f7a6a}.l-ro{--lc:#8a6a14}
+.l-ru{--lc:#8c2f3f}.l-hi{--lc:#c06a14}.l-el{--lc:#2a7fa7}.l-fa{--lc:#6a4f9a}.l-gle{--lc:#3f7f3a}.l-lt{--lc:#7f6a2a}
+.cogrow{margin:6px 0 2px;line-height:2.3}
+.cogrow h5{margin:6px 0 0;font-size:12px;color:var(--ink3);font-weight:400;letter-spacing:1px;line-height:1.6}
+.treewrap svg{min-width:1500px}
+.tree-node text{font-size:16px}
+.moderns{grid-template-columns:repeat(auto-fill,minmax(238px,1fr))}
+.moderns .stage{grid-template-columns:108px 1fr}
+.moderns .stage h4{white-space:nowrap}
